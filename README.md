@@ -1,4 +1,6 @@
 # Claude Ollama Launcher
+# !!!UPDATE - Claude Code now natively allows you to launch Claude Code with Ollama models. This script is deprecated now. 
+`ollama launch claude --model glm-5.2:cloud`
 
 A simple launcher script that lets you switch between Claude Code with Anthropic's API or local Ollama models.
 
